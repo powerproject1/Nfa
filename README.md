@@ -98,7 +98,7 @@ button{
 <div class="container">
 
 <div class="card">
-💰 <b id="money">1000</b>$ | 🪙 <b id="coin">0</b>
+💰 <b id="money">3000</b>$ | 🪙 <b id="coin">0</b>
 </div>
 
 <div class="botPanel">
